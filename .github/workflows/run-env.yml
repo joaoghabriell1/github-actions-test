@@ -20,4 +20,4 @@ jobs:
       - name: Run Bash script
         run: |
           chmod +x ./script.sh
-          ./myscript.sh
+          ./script.sh
