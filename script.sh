@@ -15,7 +15,6 @@ if [[ -f ".env" ]]; then
   echo "Value of test: $my_var"
 
   TEMPLATE="bedin"
-  BEDIN_NEXT_PUBLIC_DOMAIN="https://bedin.example.com"
 
   # Build the variable name dynamically
   VAR_NAME="$(echo "${TEMPLATE^^}_NEXT_PUBLIC_DOMAIN")"
